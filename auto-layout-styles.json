@@ -1,0 +1,851 @@
+{
+  "version": 2,
+  "exportedAt": "2026-02-14T22:53:55.499Z",
+  "pluginName": "Auto Layout Manager",
+  "figmaUserId": "684223636632291276",
+  "library": {
+    "projects": [
+      {
+        "id": "ml0kha9zbpe7yow",
+        "name": "ZA Project",
+        "groups": [
+          {
+            "id": "ml0vatwsq8i9jic",
+            "name": "New Group",
+            "variants": [
+              {
+                "id": "ml0vatwsz7b2y2x",
+                "name": "medium",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml0vb11wrmw7l58",
+                "name": "variant-2",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml0vb18rebzp6qx",
+                "name": "variant-3",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml0vb1e00r1m9du",
+                "name": "variant-4",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml0vb1jee698nrk",
+                "name": "variant-5",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "ml0vav6juxjgm58",
+            "name": "New Group",
+            "variants": [
+              {
+                "id": "ml0vav6jvfaq1rx",
+                "name": "medium",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "ml0vawba9iv2mmg",
+            "name": "New Group",
+            "variants": [
+              {
+                "id": "ml0vawba3z60664",
+                "name": "medium",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ml13z01rj87kvwd",
+        "name": "AB Project",
+        "groups": [
+          {
+            "id": "ml0vatwsq8i9jic",
+            "name": "New Group",
+            "variants": [
+              {
+                "id": "ml0vatwsz7b2y2x",
+                "name": "medium",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml0vb11wrmw7l58",
+                "name": "variant-2",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml0vb18rebzp6qx",
+                "name": "variant-3",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml0vb1e00r1m9du",
+                "name": "variant-4",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml0vb1jee698nrk",
+                "name": "variant-5",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml13z3zwfbz45br",
+                "name": "variant-6",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml13z4w56sqs4pr",
+                "name": "variant-7",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml13z50xdkt1r1n",
+                "name": "variant-8",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "ml13z55g07kmj79",
+                "name": "variant-9",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "ml0vav6juxjgm58",
+            "name": "New Group",
+            "variants": [
+              {
+                "id": "ml0vav6jvfaq1rx",
+                "name": "medium",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "ml0vawba9iv2mmg",
+            "name": "New Group",
+            "variants": [
+              {
+                "id": "ml0vawba3z60664",
+                "name": "medium",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "ml13z1vhj2mtlov",
+            "name": "New Group",
+            "variants": [
+              {
+                "id": "ml13z1vh0js3ji9",
+                "name": "medium",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "ml13z2v7btgxa8o",
+            "name": "New Group",
+            "variants": [
+              {
+                "id": "ml13z2v7pj5xy2t",
+                "name": "medium",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "activeProjectId": "ml13z01rj87kvwd"
+  }
+}
