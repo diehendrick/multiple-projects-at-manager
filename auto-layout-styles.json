@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-02-15T02:35:03.164Z",
+  "exportedAt": "2026-02-15T04:51:26.880Z",
   "pluginName": "Auto Layout Manager",
   "figmaUserId": "684223636632291276",
   "library": {
@@ -305,7 +305,53 @@
       {
         "id": "mln3cdh36bi5ntw",
         "name": "text xxx",
-        "groups": []
+        "groups": [
+          {
+            "id": "mln9oysc7q9nm4t",
+            "name": "test",
+            "variants": [
+              {
+                "id": "mln9oysc9qqpmyy",
+                "name": "medium",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              }
+            ]
+          }
+        ]
       }
     ],
     "activeProjectId": "mln3cdh36bi5ntw"
