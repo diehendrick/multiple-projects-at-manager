@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-02-15T11:55:41.488Z",
+  "exportedAt": "2026-02-15T18:32:37.904Z",
   "pluginName": "Auto Layout Manager",
   "figmaUserId": "684223636632291276",
   "library": {
@@ -211,51 +211,6 @@
             ]
           },
           {
-            "id": "ml0vav6juxjgm58",
-            "name": "New Group",
-            "variants": [
-              {
-                "id": "ml0vav6jvfaq1rx",
-                "name": "medium",
-                "description": "",
-                "direction": "VERTICAL",
-                "alignment": "START",
-                "gap": {
-                  "value": 8,
-                  "variable": null
-                },
-                "paddings": {
-                  "values": {
-                    "top": 16,
-                    "right": 16,
-                    "bottom": 16,
-                    "left": 16
-                  },
-                  "variables": {
-                    "top": null,
-                    "right": null,
-                    "bottom": null,
-                    "left": null
-                  }
-                },
-                "radius": {
-                  "values": {
-                    "topLeft": 0,
-                    "topRight": 0,
-                    "bottomLeft": 0,
-                    "bottomRight": 0
-                  },
-                  "variables": {
-                    "topLeft": null,
-                    "topRight": null,
-                    "bottomLeft": null,
-                    "bottomRight": null
-                  }
-                }
-              }
-            ]
-          },
-          {
             "id": "ml0vawba9iv2mmg",
             "name": "lo",
             "variants": [
@@ -297,21 +252,171 @@
                     "bottomRight": null
                   }
                 }
+              },
+              {
+                "id": "mlnu3tqph5ty648",
+                "name": "variant-2",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "mlnu3ub8uw3jz00",
+                "name": "variant-3",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "mlnu3uu58l9vlif",
+                "name": "variant-4",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
+              },
+              {
+                "id": "mlnu3v8cj4co9cl",
+                "name": "variant-5",
+                "description": "",
+                "direction": "VERTICAL",
+                "alignment": "START",
+                "gap": {
+                  "value": 8,
+                  "variable": null
+                },
+                "paddings": {
+                  "values": {
+                    "top": 16,
+                    "right": 16,
+                    "bottom": 16,
+                    "left": 16
+                  },
+                  "variables": {
+                    "top": null,
+                    "right": null,
+                    "bottom": null,
+                    "left": null
+                  }
+                },
+                "radius": {
+                  "values": {
+                    "topLeft": 0,
+                    "topRight": 0,
+                    "bottomLeft": 0,
+                    "bottomRight": 0
+                  },
+                  "variables": {
+                    "topLeft": null,
+                    "topRight": null,
+                    "bottomLeft": null,
+                    "bottomRight": null
+                  }
+                }
               }
             ]
-          }
-        ]
-      },
-      {
-        "id": "mln3cdh36bi5ntw",
-        "name": "text xxx",
-        "groups": [
+          },
           {
-            "id": "mln9oysc7q9nm4t",
-            "name": "test",
+            "id": "mlnu1apcdi7q87c",
+            "name": "New Group",
             "variants": [
               {
-                "id": "mln9oysc9qqpmyy",
+                "id": "mlnu1apcaqkv5v7",
                 "name": "medium",
                 "description": "",
                 "direction": "VERTICAL",
@@ -354,6 +459,6 @@
         ]
       }
     ],
-    "activeProjectId": "mln3cdh36bi5ntw"
+    "activeProjectId": "ml13z01rj87kvwd"
   }
 }
