@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-02-15T11:55:41.488Z",
+  "exportedAt": "2026-03-17T13:29:47.058Z",
   "pluginName": "Auto Layout Manager",
   "figmaUserId": "684223636632291276",
   "library": {
@@ -10,25 +10,25 @@
         "name": "AB Project",
         "groups": [
           {
-            "id": "ml0vatwsq8i9jic",
-            "name": "New Group",
+            "id": "mmslddmudkilotc",
+            "name": "job card",
             "variants": [
               {
-                "id": "ml0vatwsz7b2y2x",
-                "name": "medium",
+                "id": "mmsle2hn7026a9d",
+                "name": "root-container",
                 "description": "",
                 "direction": "VERTICAL",
-                "alignment": "START",
+                "alignment": "CENTER",
                 "gap": {
-                  "value": 8,
+                  "value": 24,
                   "variable": null
                 },
                 "paddings": {
                   "values": {
-                    "top": 16,
-                    "right": 16,
-                    "bottom": 16,
-                    "left": 16
+                    "top": 24,
+                    "right": 24,
+                    "bottom": 24,
+                    "left": 24
                   },
                   "variables": {
                     "top": null,
@@ -39,10 +39,10 @@
                 },
                 "radius": {
                   "values": {
-                    "topLeft": 0,
-                    "topRight": 0,
-                    "bottomLeft": 0,
-                    "bottomRight": 0
+                    "topLeft": 16,
+                    "topRight": 16,
+                    "bottomLeft": 16,
+                    "bottomRight": 16
                   },
                   "variables": {
                     "topLeft": null,
@@ -50,24 +50,69 @@
                     "bottomLeft": null,
                     "bottomRight": null
                   }
+                },
+                "width": {
+                  "mode": "FIXED",
+                  "value": 386
+                },
+                "height": {
+                  "mode": "HUG",
+                  "value": 307
+                },
+                "fill": {
+                  "hex": "FFFFFF",
+                  "opacity": 100,
+                  "visible": true,
+                  "variable": null
+                },
+                "stroke": {
+                  "color": {
+                    "hex": "000000",
+                    "opacity": 100,
+                    "variable": null
+                  },
+                  "weight": {
+                    "position": "ALL",
+                    "unified": 1,
+                    "unifiedVariable": null,
+                    "individual": {
+                      "top": 1,
+                      "right": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "individualVariables": {
+                      "top": null,
+                      "right": null,
+                      "bottom": null,
+                      "left": null
+                    }
+                  },
+                  "type": "SOLID",
+                  "dashPattern": {
+                    "dash": 5,
+                    "gap": 5
+                  },
+                  "visible": false,
+                  "align": "INSIDE"
                 }
               },
               {
-                "id": "ml0vb11wrmw7l58",
-                "name": "variant-2",
+                "id": "mmslfi0hjwd3l3k",
+                "name": "header",
                 "description": "",
-                "direction": "VERTICAL",
-                "alignment": "START",
+                "direction": "HORIZONTAL",
+                "alignment": "SPACE_BETWEEN",
                 "gap": {
-                  "value": 8,
+                  "value": 0,
                   "variable": null
                 },
                 "paddings": {
                   "values": {
-                    "top": 16,
-                    "right": 16,
-                    "bottom": 16,
-                    "left": 16
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
                   },
                   "variables": {
                     "top": null,
@@ -89,24 +134,69 @@
                     "bottomLeft": null,
                     "bottomRight": null
                   }
+                },
+                "width": {
+                  "mode": "FILL",
+                  "value": 338
+                },
+                "height": {
+                  "mode": "HUG",
+                  "value": 48
+                },
+                "fill": {
+                  "hex": "FF5656",
+                  "opacity": 0,
+                  "visible": true,
+                  "variable": null
+                },
+                "stroke": {
+                  "color": {
+                    "hex": "000000",
+                    "opacity": 100,
+                    "variable": null
+                  },
+                  "weight": {
+                    "position": "ALL",
+                    "unified": 1,
+                    "unifiedVariable": null,
+                    "individual": {
+                      "top": 1,
+                      "right": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "individualVariables": {
+                      "top": null,
+                      "right": null,
+                      "bottom": null,
+                      "left": null
+                    }
+                  },
+                  "type": "SOLID",
+                  "dashPattern": {
+                    "dash": 5,
+                    "gap": 5
+                  },
+                  "visible": false,
+                  "align": "INSIDE"
                 }
               },
               {
-                "id": "ml0vb18rebzp6qx",
-                "name": "variant-3",
+                "id": "mmslfmdgcy6dh85",
+                "name": "job-info",
                 "description": "",
                 "direction": "VERTICAL",
-                "alignment": "START",
+                "alignment": "TOP_LEFT",
                 "gap": {
-                  "value": 8,
+                  "value": 16,
                   "variable": null
                 },
                 "paddings": {
                   "values": {
-                    "top": 16,
-                    "right": 16,
-                    "bottom": 16,
-                    "left": 16
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
                   },
                   "variables": {
                     "top": null,
@@ -128,24 +218,69 @@
                     "bottomLeft": null,
                     "bottomRight": null
                   }
+                },
+                "width": {
+                  "mode": "FILL",
+                  "value": 338
+                },
+                "height": {
+                  "mode": "HUG",
+                  "value": 97
+                },
+                "fill": {
+                  "hex": "FF5656",
+                  "opacity": 0,
+                  "visible": true,
+                  "variable": null
+                },
+                "stroke": {
+                  "color": {
+                    "hex": "000000",
+                    "opacity": 100,
+                    "variable": null
+                  },
+                  "weight": {
+                    "position": "ALL",
+                    "unified": 1,
+                    "unifiedVariable": null,
+                    "individual": {
+                      "top": 1,
+                      "right": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "individualVariables": {
+                      "top": null,
+                      "right": null,
+                      "bottom": null,
+                      "left": null
+                    }
+                  },
+                  "type": "SOLID",
+                  "dashPattern": {
+                    "dash": 5,
+                    "gap": 5
+                  },
+                  "visible": false,
+                  "align": "INSIDE"
                 }
               },
               {
-                "id": "ml0vb1e00r1m9du",
-                "name": "variant-4",
+                "id": "mmslfqbxl2hei47",
+                "name": "footer",
                 "description": "",
-                "direction": "VERTICAL",
-                "alignment": "START",
+                "direction": "HORIZONTAL",
+                "alignment": "SPACE_BETWEEN",
                 "gap": {
-                  "value": 8,
+                  "value": 0,
                   "variable": null
                 },
                 "paddings": {
                   "values": {
-                    "top": 16,
-                    "right": 16,
-                    "bottom": 16,
-                    "left": 16
+                    "top": 0,
+                    "right": 0,
+                    "bottom": 0,
+                    "left": 0
                   },
                   "variables": {
                     "top": null,
@@ -167,186 +302,51 @@
                     "bottomLeft": null,
                     "bottomRight": null
                   }
-                }
-              },
-              {
-                "id": "ml0vb1jee698nrk",
-                "name": "variant-5",
-                "description": "",
-                "direction": "VERTICAL",
-                "alignment": "START",
-                "gap": {
-                  "value": 8,
+                },
+                "width": {
+                  "mode": "FILL",
+                  "value": 338
+                },
+                "height": {
+                  "mode": "HUG",
+                  "value": 41
+                },
+                "fill": {
+                  "hex": "FF5656",
+                  "opacity": 0,
+                  "visible": true,
                   "variable": null
                 },
-                "paddings": {
-                  "values": {
-                    "top": 16,
-                    "right": 16,
-                    "bottom": 16,
-                    "left": 16
+                "stroke": {
+                  "color": {
+                    "hex": "000000",
+                    "opacity": 100,
+                    "variable": null
                   },
-                  "variables": {
-                    "top": null,
-                    "right": null,
-                    "bottom": null,
-                    "left": null
-                  }
-                },
-                "radius": {
-                  "values": {
-                    "topLeft": 0,
-                    "topRight": 0,
-                    "bottomLeft": 0,
-                    "bottomRight": 0
+                  "weight": {
+                    "position": "ALL",
+                    "unified": 1,
+                    "unifiedVariable": null,
+                    "individual": {
+                      "top": 1,
+                      "right": 1,
+                      "bottom": 1,
+                      "left": 1
+                    },
+                    "individualVariables": {
+                      "top": null,
+                      "right": null,
+                      "bottom": null,
+                      "left": null
+                    }
                   },
-                  "variables": {
-                    "topLeft": null,
-                    "topRight": null,
-                    "bottomLeft": null,
-                    "bottomRight": null
-                  }
-                }
-              }
-            ]
-          },
-          {
-            "id": "ml0vav6juxjgm58",
-            "name": "New Group",
-            "variants": [
-              {
-                "id": "ml0vav6jvfaq1rx",
-                "name": "medium",
-                "description": "",
-                "direction": "VERTICAL",
-                "alignment": "START",
-                "gap": {
-                  "value": 8,
-                  "variable": null
-                },
-                "paddings": {
-                  "values": {
-                    "top": 16,
-                    "right": 16,
-                    "bottom": 16,
-                    "left": 16
+                  "type": "SOLID",
+                  "dashPattern": {
+                    "dash": 5,
+                    "gap": 5
                   },
-                  "variables": {
-                    "top": null,
-                    "right": null,
-                    "bottom": null,
-                    "left": null
-                  }
-                },
-                "radius": {
-                  "values": {
-                    "topLeft": 0,
-                    "topRight": 0,
-                    "bottomLeft": 0,
-                    "bottomRight": 0
-                  },
-                  "variables": {
-                    "topLeft": null,
-                    "topRight": null,
-                    "bottomLeft": null,
-                    "bottomRight": null
-                  }
-                }
-              }
-            ]
-          },
-          {
-            "id": "ml0vawba9iv2mmg",
-            "name": "lo",
-            "variants": [
-              {
-                "id": "ml0vawba3z60664",
-                "name": "medium",
-                "description": "",
-                "direction": "VERTICAL",
-                "alignment": "START",
-                "gap": {
-                  "value": 8,
-                  "variable": null
-                },
-                "paddings": {
-                  "values": {
-                    "top": 16,
-                    "right": 16,
-                    "bottom": 16,
-                    "left": 16
-                  },
-                  "variables": {
-                    "top": null,
-                    "right": null,
-                    "bottom": null,
-                    "left": null
-                  }
-                },
-                "radius": {
-                  "values": {
-                    "topLeft": 0,
-                    "topRight": 0,
-                    "bottomLeft": 0,
-                    "bottomRight": 0
-                  },
-                  "variables": {
-                    "topLeft": null,
-                    "topRight": null,
-                    "bottomLeft": null,
-                    "bottomRight": null
-                  }
-                }
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "mln3cdh36bi5ntw",
-        "name": "text xxx",
-        "groups": [
-          {
-            "id": "mln9oysc7q9nm4t",
-            "name": "test",
-            "variants": [
-              {
-                "id": "mln9oysc9qqpmyy",
-                "name": "medium",
-                "description": "",
-                "direction": "VERTICAL",
-                "alignment": "START",
-                "gap": {
-                  "value": 8,
-                  "variable": null
-                },
-                "paddings": {
-                  "values": {
-                    "top": 16,
-                    "right": 16,
-                    "bottom": 16,
-                    "left": 16
-                  },
-                  "variables": {
-                    "top": null,
-                    "right": null,
-                    "bottom": null,
-                    "left": null
-                  }
-                },
-                "radius": {
-                  "values": {
-                    "topLeft": 0,
-                    "topRight": 0,
-                    "bottomLeft": 0,
-                    "bottomRight": 0
-                  },
-                  "variables": {
-                    "topLeft": null,
-                    "topRight": null,
-                    "bottomLeft": null,
-                    "bottomRight": null
-                  }
+                  "visible": false,
+                  "align": "INSIDE"
                 }
               }
             ]
@@ -354,6 +354,6 @@
         ]
       }
     ],
-    "activeProjectId": "mln3cdh36bi5ntw"
+    "activeProjectId": "ml13z01rj87kvwd"
   }
 }
